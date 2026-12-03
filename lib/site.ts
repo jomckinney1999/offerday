@@ -1,5 +1,5 @@
 /**
- * Morphy, the sister site (free file converter). Fill in its live address;
- * while it's empty the footer doesn't link to it rather than guessing.
+ * Morphy, the sister site (free file converter). NEXT_PUBLIC_MORPHY_URL
+ * overrides it; an empty value hides the footer link.
  */
-export const MORPHY_URL: string = process.env.NEXT_PUBLIC_MORPHY_URL ?? "";
+export const MORPHY_URL: string = process.env.NEXT_PUBLIC_MORPHY_URL ?? "https://morphy-theta.vercel.app";

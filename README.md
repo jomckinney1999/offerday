@@ -18,7 +18,7 @@ npm run build    # static site in out/
 
 ## Deploy
 
-Import the repo in Vercel; it's detected as Next.js and exported as static files. Optional: `NEXT_PUBLIC_MORPHY_URL` links the footer to Morphy, the sister file converter.
+Import the repo in Vercel; it's detected as Next.js and exported as static files. The footer links to Morphy, the sister file converter, at https://morphy-theta.vercel.app (`NEXT_PUBLIC_MORPHY_URL` overrides it).
 
 ## Where things live
 
